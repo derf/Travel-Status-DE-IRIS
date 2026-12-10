@@ -24,14 +24,18 @@ jobs:
       image: perl:${{ matrix.perl-version }}
 
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
       - name: perl -V
         run: perl -V
       - name: Install Dependencies
-        run: curl -sL https://raw.githubusercontent.com/skaji/cpm/master/cpm | perl - install -g --show-build-log-on-failure
+        run: |
+          curl -fsSL --retry 3 --retry-delay 2 https://raw.githubusercontent.com/skaji/cpm/master/cpm | perl - install -g --show-build-log-on-failure
+          cpanm --notest Module::Build
       - name: Pre-Build
         run: perl Build.PL
       - name: Build
         run: ./Build
+      - name: Run Author Tests
+        run: prove -bl xt
       - name: Run Tests
         run: prove -bl t
