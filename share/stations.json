@@ -23958,20 +23958,20 @@
       "name" : "Europaplatz (U), Karlsruhe"
    },
    {
+      "ds100" : "RKSEP",
+      "eva" : 160037,
+      "latlong" : [
+         49.00954,
+         8.394963
+      ],
+      "name" : "Europaplatz, Karlsruhe"
+   },
+   {
       "ds100" : "PQKER",
       "eva" : 240037,
       "latlong" : [
          49.009666,
          8.395026
-      ],
-      "name" : "Europaplatz, Karlsruhe"
-   },
-   {
-      "ds100" : "RKSEP",
-      "eva" : 721358,
-      "latlong" : [
-         49.010104,
-         8.393553
       ],
       "name" : "Europaplatz, Karlsruhe"
    },
@@ -56223,11 +56223,11 @@
       "name" : "München Flughafen Besucherpark"
    },
    {
-      "ds100" : "MFHM",
+      "ds100" : "MFHT",
       "eva" : 8004168,
       "latlong" : [
-         48.353728,
-         11.78597
+         48.353733,
+         11.785973
       ],
       "name" : "München Flughafen Terminal"
    },
@@ -57418,6 +57418,15 @@
          7.139418
       ],
       "name" : "Neef"
+   },
+   {
+      "ds100" : "HNEE",
+      "eva" : 8004224,
+      "latlong" : [
+         53.305504,
+         7.437369
+      ],
+      "name" : "Neermoor"
    },
    {
       "ds100" : "XBN",
@@ -71199,11 +71208,11 @@
       "name" : "Rückersdorf(Mfr)"
    },
    {
-      "ds100" : "FRDH",
+      "ds100" : "FRHH",
       "eva" : 8005213,
       "latlong" : [
-         49.97689,
-         7.915418
+         49.976933,
+         7.915424
       ],
       "name" : "Rüdesheim(Rhein)"
    },
