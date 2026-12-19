@@ -13383,6 +13383,15 @@
       "name" : "Bunde(NL)"
    },
    {
+      "ds100" : "HBUD",
+      "eva" : 8001269,
+      "latlong" : [
+         53.18245,
+         7.26492
+      ],
+      "name" : "Bunde(Ostfriesl)"
+   },
+   {
       "ds100" : "SBTR",
       "eva" : 8079087,
       "latlong" : [
@@ -38878,6 +38887,15 @@
          9.812535
       ],
       "name" : "Igersheim"
+   },
+   {
+      "ds100" : "HIHP",
+      "eva" : 8003051,
+      "latlong" : [
+         53.170692,
+         7.45106
+      ],
+      "name" : "Ihrhove"
    },
    {
       "ds100" : "RIR",
