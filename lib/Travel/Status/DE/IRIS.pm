@@ -4,7 +4,7 @@ use strict;
 use warnings;
 use 5.014;
 
-our $VERSION = '2.05';
+our $VERSION = '2.06';
 
 use Carp qw(confess cluck);
 use DateTime;
@@ -1004,7 +1004,7 @@ Non-blocking variant (EXPERIMENTAL):
 
 =head1 VERSION
 
-version 2.05
+version 2.06
 
 =head1 DEPRECATION NOTICE
 

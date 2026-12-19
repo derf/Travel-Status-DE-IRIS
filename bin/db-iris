@@ -4,7 +4,7 @@ use warnings;
 use 5.014;
 use utf8;
 
-our $VERSION = '2.05';
+our $VERSION = '2.06';
 
 use DateTime;
 use DateTime::Format::Strptime;
@@ -599,7 +599,7 @@ B<db-iris> I<lat>:I<lon>
 
 =head1 VERSION
 
-version 2.05
+version 2.06
 
 =head1 DEPRECATION NOTICE
 
