@@ -31941,15 +31941,6 @@
       "name" : "Hagondange"
    },
    {
-      "ds100" : "RKHA",
-      "eva" : 8003185,
-      "latlong" : [
-         49.025938,
-         8.453645
-      ],
-      "name" : "Hagsfeld Bahnhof"
-   },
-   {
       "ds100" : "PQKHA",
       "eva" : 378402,
       "latlong" : [
@@ -41173,6 +41164,15 @@
          8.462822
       ],
       "name" : "Karlsruhe-Durlach"
+   },
+   {
+      "ds100" : "RKHA",
+      "eva" : 8003185,
+      "latlong" : [
+         49.025938,
+         8.453645
+      ],
+      "name" : "Karlsruhe-Hagsfeld"
    },
    {
       "ds100" : "RKSR",
