@@ -26505,15 +26505,6 @@
       "name" : "Friedland(Han)"
    },
    {
-      "ds100" : "KFWH",
-      "eva" : 8002104,
-      "latlong" : [
-         50.802044,
-         7.159382
-      ],
-      "name" : "Friedrich Wilhelmshütte"
-   },
-   {
       "ds100" : "UFR",
       "eva" : 8011578,
       "latlong" : [
@@ -53334,15 +53325,6 @@
       "name" : "Memmingen"
    },
    {
-      "ds100" : "KMD",
-      "eva" : 8003966,
-      "latlong" : [
-         50.779917,
-         7.149549
-      ],
-      "name" : "Menden(Rheinl)"
-   },
-   {
       "ds100" : "EMED",
       "eva" : 8003967,
       "latlong" : [
@@ -72081,6 +72063,15 @@
       "name" : "Sankt Augustin Zentrum"
    },
    {
+      "ds100" : "KMD",
+      "eva" : 8003966,
+      "latlong" : [
+         50.779917,
+         7.149549
+      ],
+      "name" : "Sankt Augustin-Menden"
+   },
+   {
       "ds100" : "XFSN",
       "eva" : 8702039,
       "latlong" : [
@@ -81754,6 +81745,15 @@
          7.150892
       ],
       "name" : "Troisdorf"
+   },
+   {
+      "ds100" : "KFWH",
+      "eva" : 8002104,
+      "latlong" : [
+         50.802044,
+         7.159382
+      ],
+      "name" : "Troisdorf-Friedrich-Wilhelms-Hütte"
    },
    {
       "ds100" : "XLTV",
